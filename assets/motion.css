@@ -54,6 +54,7 @@ body::before{
   .reveal{opacity:1;transform:none;transition:none}
   .card.in:hover{transform:none}
   .card::after{transition:none;transform:scaleX(1)}
+  .view-btn::after{animation:none;display:none}
   .hero .kicker,.hero h1,.hero .sub,.hero .actions{animation:none}
   .card-img img{transition:none}
   .float-projects{transition:none}
@@ -72,7 +73,10 @@ body::before{
   .stat::before{animation:none}
 }
 
-/* orbiting orange dot around "View Project" buttons (positioned by app.js) */
-.view-btn .orbit-dot{position:absolute;left:0;top:0;width:10px;height:10px;margin:0;border-radius:50%;
-  background:var(--gold);box-shadow:0 0 10px 3px var(--gold),0 0 22px 6px rgba(231,114,24,.45);
-  pointer-events:none;z-index:2;will-change:transform}
+
+/* "View Project" button: a soft light sweep passes across it */
+.view-btn{overflow:hidden}
+.view-btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;pointer-events:none;z-index:1;
+  background:linear-gradient(100deg,transparent 0%,rgba(255,255,255,.5) 50%,transparent 100%);
+  transform:skewX(-20deg);animation:btn-shine 3.6s ease-in-out infinite}
+@keyframes btn-shine{0%,30%{left:-60%}70%,100%{left:120%}}
