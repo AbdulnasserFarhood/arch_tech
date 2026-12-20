@@ -54,6 +54,8 @@ body::before{
   .reveal{opacity:1;transform:none;transition:none}
   .card.in:hover{transform:none}
   .card::after{transition:none;transform:scaleX(1)}
+  .lead-hl::after{transition:none;transform:scaleX(1)}
+  .tl-item::before{transition:none}
   .view-btn::after{animation:none;display:none}
   .cat-card h3 .en,.cat-card h3 .ar{animation:none}
   .hero .kicker,.hero h1,.hero .sub,.hero .actions{animation:none}

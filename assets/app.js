@@ -8,6 +8,8 @@
   try { prefs = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { prefs = {}; }
   const savePrefs = () => { try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {} };
 
+  // smaller copies made next to each image: -s (cards) and -m (project gallery); the full file opens in the lightbox
+  const variant = (src, suf) => String(src).replace(/\.webp$/i, suf + '.webp');
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   // bilingual text: shows the one matching the current language (CSS does the switch)
   const bi = o => o ? `<span class="en">${esc(o.en)}</span><span class="ar">${esc(o.ar)}</span>` : '';
@@ -47,7 +49,7 @@
     return `
     <article class="card reveal">
       <button class="card-img" type="button" data-open="${esc(p.id)}" aria-label="${esc(p.title.en)}">
-        <img src="${esc(p.cover)}" alt="${esc(p.title.en)}" loading="lazy">
+        <img src="${esc(variant(p.cover, '-s'))}" alt="${esc(p.title.en)}" loading="lazy" decoding="async">
       </button>
       <div class="card-body">
         <h3>${bi(p.title)}</h3>
@@ -65,7 +67,7 @@
     return `
     <article class="card cat-card reveal" data-cat="${esc(c.key)}">
       <button class="card-img" type="button" data-cat-open="${esc(c.key)}" aria-label="${esc(c.en)}">
-        <img src="${esc(cover)}" alt="${esc(c.en)}" loading="lazy">
+        <img src="${esc(variant(cover, '-s'))}" alt="${esc(c.en)}" loading="lazy" decoding="async">
       </button>
       <div class="card-body">
         <h3>${bi(c)}</h3>
@@ -138,7 +140,7 @@
     const gal = document.getElementById('pm-gallery');
     gal.innerHTML = p.images.map(im => {
       const alt = im.caption ? im.caption.en : p.title.en;
-      return `<figure><img src="${esc(im.src)}" alt="${esc(alt)}" loading="lazy" data-full="${esc(im.src)}">` +
+      return `<figure><img src="${esc(variant(im.src, '-m'))}" alt="${esc(alt)}" loading="lazy" decoding="async" data-full="${esc(im.src)}">` +
              (im.caption ? `<figcaption>${bi(im.caption)}</figcaption>` : '') + `</figure>`;
     }).join('');
     const imgs = Array.from(gal.querySelectorAll('img'));
@@ -238,6 +240,27 @@
     new IntersectionObserver(es => es.forEach(en => floatBtn.classList.toggle('show', !en.isIntersecting)),
       { threshold: 0.2 }).observe(heroEl);
   }
+
+  // ---------- About section: paragraphs and timeline items appear as you scroll ----------
+  document.querySelectorAll('#about .reveal, #about .tl-item').forEach(function (el) { revealObs.observe(el); });
+
+  // ---------- About section: the orange line down the timeline fills as you scroll ----------
+  (function () {
+    var tl = document.getElementById('timeline');
+    if (!tl) return;
+    if (reduceMotion) { tl.style.setProperty('--tp', 1); return; }
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var r = tl.getBoundingClientRect(), vh = window.innerHeight;
+      var p = (vh * 0.7 - r.top) / r.height;
+      tl.style.setProperty('--tp', Math.min(1, Math.max(0, p)).toFixed(4));
+    }
+    function req() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+    window.addEventListener('scroll', req, { passive: true });
+    window.addEventListener('resize', req);
+    update();
+  })();
 
   // ---------- Load projects ----------
   fetch('assets/data/projects.json')
