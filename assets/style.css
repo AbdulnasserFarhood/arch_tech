@@ -243,3 +243,18 @@ html[dir="rtl"] .lead-hl::after{transform-origin:right center}
 .stat{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.35)}
 .stat:nth-child(odd){background:rgba(42,24,70,.8)}
 .stat:nth-child(even){background:rgba(231,114,24,.8)}
+
+/* ---- experience cards: glassmorphism, with the brand colour reflected in the glass ---- */
+#numbers{position:relative;overflow:hidden;background:var(--off)}
+#numbers::before,#numbers::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:0}
+#numbers::before{background:var(--gold);opacity:.55;top:-140px;inset-inline-start:-130px}
+#numbers::after{background:var(--charcoal);opacity:.35;bottom:-170px;inset-inline-end:-130px}
+#numbers .wrap{position:relative;z-index:1}
+.stat{backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);
+  border:1px solid rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 24px 46px -26px rgba(42,24,70,.45)}
+.stat:nth-child(odd){background:radial-gradient(circle at 18% 12%,rgba(42,24,70,.4),transparent 58%),linear-gradient(135deg,rgba(255,255,255,.42),rgba(255,255,255,.12))}
+.stat:nth-child(even){background:radial-gradient(circle at 18% 12%,rgba(231,114,24,.55),transparent 58%),linear-gradient(135deg,rgba(255,255,255,.42),rgba(255,255,255,.12))}
+.stat .num{color:var(--charcoal)}
+.stat .lbl{color:var(--charcoal)}
+.stat:nth-child(odd) .stat-icon{color:var(--gold)}
+.stat:nth-child(even) .stat-icon{color:var(--charcoal)}
