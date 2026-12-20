@@ -633,55 +633,11 @@
    ]
   },
   {
-   "id": "drawing-model",
-   "category": "technical",
-   "title": {
-    "en": "Apartment Layout — Furnished Plan",
-    "ar": "مخطط شقة — مسقط مفروش"
-   },
-   "description": {
-    "en": "Dimensioned furnished plan of a residential apartment showing the living room with an L-shaped sofa and coffee table, a second seating area, and the kitchen with its counters and appliances.",
-    "ar": "مخطط مكوّت ومفروش لشقة سكنية، يوضح غرفة المعيشة بكنبة على شكل L وطاولة القهوة، ومنطقة جلوس ثانية، والمطبخ بأغراضه وأجهزته."
-   },
-   "location": null,
-   "year": null,
-   "video": null,
-   "cover": "assets/img/drawing-model/drawing-model-01.webp",
-   "images": [
-    {
-     "src": "assets/img/drawing-model/drawing-model-01.webp",
-     "caption": null
-    }
-   ]
-  },
-  {
-   "id": "kitchen",
-   "category": "technical",
-   "title": {
-    "en": "Kitchen Detail Plan",
-    "ar": "مخطط المطبخ"
-   },
-   "description": {
-    "en": "Dimensioned plan of the apartment with a detailed kitchen layout: counters, sink, cooktop and appliances, plus a dining table with chairs in the adjoining space.",
-    "ar": "مخطط مكوّت للشقة مع تفصيل المطبخ: الكاونترات والمغسلة والطباخ والأجهزة، إضافةً إلى طاولة طعام بكراسيها في الفراغ المجاور."
-   },
-   "location": null,
-   "year": null,
-   "video": null,
-   "cover": "assets/img/kitchen/kitchen-01.webp",
-   "images": [
-    {
-     "src": "assets/img/kitchen/kitchen-01.webp",
-     "caption": null
-    }
-   ]
-  },
-  {
    "id": "licensing",
    "category": "technical",
    "title": {
-    "en": "Architectural Licensing Package — Arteez, Rural Damascus",
-    "ar": "حزمة الترخيص المعماري — عرطوز، ريف دمشق"
+    "en": "Architectural Licensing Package — About 15 Licenses in Rural Damascus",
+    "ar": "حزمة الترخيص المعماري — حوالي 15 رخصة في ريف دمشق"
    },
    "description": {
     "en": "Architectural licensing project in Arteez, Rural Damascus. All drawings required for the licence were designed and delivered: third-floor and ground-floor plans, ground and typical floor plans, sections, facades and cladding elevations.",
