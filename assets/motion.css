@@ -33,3 +33,21 @@ body::before{
 @media (prefers-reduced-motion:reduce){
   .view-btn{animation:none}
 }
+
+/* hero text rises in once on load */
+.hero .kicker,.hero h1,.hero .sub,.hero .actions{animation:hero-rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.12s}
+.hero .sub{animation-delay:.26s}
+.hero .actions{animation-delay:.4s}
+@keyframes hero-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+/* card lifts and gains a shadow on hover (only after it has appeared) */
+.card.in{transition:opacity .7s ease,transform .45s ease,box-shadow .45s ease}
+.card.in:hover{transform:translateY(-4px);box-shadow:0 20px 38px -22px rgba(32,32,32,.45)}
+
+/* reduced-motion users get none of this */
+@media (prefers-reduced-motion:reduce){
+  .hero .kicker,.hero h1,.hero .sub,.hero .actions{animation:none}
+  .card.in:hover{transform:none}
+  .float-projects{transition:none}
+}
