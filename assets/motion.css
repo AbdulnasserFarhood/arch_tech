@@ -21,7 +21,7 @@ body::before{
 /* project cards: outer gold glow, and a gold dot that keeps travelling around the card */
 .card{box-shadow:0 0 44px -4px rgba(231,114,24,.55)}
 .card::before,.stat::before{
-  content:"";position:absolute;inset:-3px;z-index:-1;border-radius:4px;padding:2px;
+  content:"";position:absolute;inset:-3px;z-index:-1;border-radius:8px;padding:2px;
   background:conic-gradient(from var(--a),transparent 0deg 346deg,var(--gold) 352deg,transparent 358deg);
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
   -webkit-mask-composite:xor;
@@ -37,7 +37,7 @@ body::before{
 
 /* View Project: a tiny gold dot circles the button */
 .view-btn::before{
-  content:"";position:absolute;inset:-5px;z-index:-1;border-radius:4px;padding:2px;
+  content:"";position:absolute;inset:-5px;z-index:-1;border-radius:8px;padding:2px;
   background:conic-gradient(from var(--a),transparent 0deg 336deg,var(--gold) 344deg,transparent 352deg);
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
   -webkit-mask-composite:xor;
@@ -65,7 +65,7 @@ body::before{
 
 /* experience stat cards: a small orange dot travels around each card */
 .stat::before{
-  content:"";position:absolute;inset:-3px;z-index:-1;border-radius:4px;padding:2px;
+  content:"";position:absolute;inset:-3px;z-index:-1;border-radius:8px;padding:2px;
   background:conic-gradient(from var(--a),transparent 0deg 346deg,var(--gold) 352deg,transparent 358deg);
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
   -webkit-mask-composite:xor;
