@@ -1,64 +1,40 @@
 {
  "categories": [
   {
-   "key": "plans",
-   "en": "Architectural Plans & 2D Drawings",
-   "ar": "المخططات المعمارية والرسومات ثنائية الأبعاد",
+   "key": "architecture",
+   "en": "Architectural Design",
+   "ar": "التصميم المعماري",
    "description": {
-    "en": "Technical documentation for design and execution: dimensioned plans, sections and construction details, including structural connection drawings. Prepared for architectural licensing and site execution, as part of full design packages.",
-    "ar": "توثيق فني للتصميم والتنفيذ: مخططات مكوتة ومقاطع وتفاصيل إنشائية، بما فيها رسومات وصلات الهيكل الإنشائي. تُعدّ لأغراض الترخيص المعماري والتنفيذ في الموقع، ضمن حزم التصميم الكاملة."
-   }
+    "en": "Architectural design of residential and commercial towers, villas and facades, the villa compound, urban planning and landscape design.",
+    "ar": "التصميم المعماري للأبراج السكنية والتجارية، والفلل والواجهات، ومجمّع الفلل، والتخطيط العمراني وتصميم اللاندسكيب."
+   },
+   "cover": "assets/img/towers/01.webp"
   },
   {
-   "key": "exterior",
-   "en": "Exterior Design",
-   "ar": "التصميم الخارجي",
+   "key": "technical",
+   "en": "Technical Drawings",
+   "ar": "المخططات والتفاصيل الهندسية",
    "description": {
-    "en": "Exterior and facade design for residential buildings and villas: high-rise facades with balconies, planted terraces and sculpted structural frames, and classical villa elevations with arched openings and decorative stone panels.",
-    "ar": "تصميم الواجهات والمظهر الخارجي للمباني السكنية والفلل: واجهات أبراج مرتفعة بشرفات وتراسات مزروعة وهياكل إنشائية منحوتة، وواجهات فلل كلاسيكية بفتحات مقوّسة وألواح حجرية زخرفية."
-   }
-  },
-  {
-   "key": "site",
-   "en": "Site Planning",
-   "ar": "تخطيط الموقع",
-   "description": {
-    "en": "Site planning: organizing buildings, circulation, open spaces and access across a whole plot, for villa compounds and urban blocks. The work includes zoning, comparing alternative layouts and developing a master plan, along with urban landscape analysis, a focus of postgraduate research.",
-    "ar": "تخطيط الموقع: تنظيم المباني والحركة والمساحات المفتوحة والدخول عبر قطعة أرض كاملة، لمجمّعات الفلل والكتل العمرانية. يشمل ذلك التقسيم، ومقارنة التوزيعات البديلة، وإعداد المخطط العام، إضافة إلى تحليل المشهد العمراني، وهو محور من أبحاث الدراسات العليا."
-   }
-  },
-  {
-   "key": "landscape",
-   "en": "Landscape Design",
-   "ar": "تصميم الحدائق",
-   "description": {
-    "en": "Landscape design for outdoor spaces and courtyards: planting beds, water features, garden seating and decorative screens, coordinated with the architecture of the building.",
-    "ar": "تصميم الحدائق والفراغات الخارجية والفناءات: أحواض نباتية، ومسطحات مائية، ومقاعد حديقة، وحواجز زخرفية، منسّقة مع عمارة المبنى."
-   }
-  },
-  {
-   "key": "space",
-   "en": "Space Planning",
-   "ar": "توزيع المساحات",
-   "description": {
-    "en": "Space planning: zoning and furniture layouts for functional interiors, including educational and public spaces. The RoboGeex makerspace shows the full process, from dimensioned plans and zoning diagrams to 2D and 3D visualizations and flexible furniture studies.",
-    "ar": "توزيع المساحات: تقسيم المناطق وتوزيع الأثاث للفراغات الوظيفية، بما فيها المساحات التعليمية والعامة. يعرض مشروع مساحة روبوجيكس التعليمية المسار الكامل، من المساقط المكوتة ومخططات التقسيم إلى التصورات ثنائية وثلاثية الأبعاد ودراسات الأثاث المرن."
-   }
+    "en": "Plans, sections, 2D drawings and execution details, prepared as technical documentation for design approval and site execution.",
+    "ar": "المساقط والمقاطع والرسومات ثنائية الأبعاد والتفاصيل التنفيذية، تُعدّ كتوثيق فني لاعتماد التصميم وتنفيذه في الموقع."
+   },
+   "cover": "assets/img/technical/03.webp"
   },
   {
    "key": "interior",
    "en": "Interior Design",
    "ar": "التصميم الداخلي",
    "description": {
-    "en": "Interior design for residential apartments and villas: living, dining and kitchen concepts with material palettes, wood-slat features, layered lighting and furniture selection, presented with photorealistic visualizations.",
-    "ar": "التصميم الداخلي للشقق السكنية والفلل: مفاهيم لغرف المعيشة والطعام والمطبخ، بلوحات مواد، وألواح خشبية، وإضاءة متعددة الطبقات، واختيار الأثاث، مع تصورات واقعية."
-   }
+    "en": "Interior design for apartments, offices and halls, including the distribution of spaces and furniture.",
+    "ar": "التصميم الداخلي للشقق والمكاتب والقاعات، مع توزيع الفراغات والأثاث."
+   },
+   "cover": "assets/img/robogeex/06.webp"
   }
  ],
  "projects": [
   {
    "id": "technical",
-   "category": "plans",
+   "category": "technical",
    "title": {
     "en": "Geodesic Dome & Parametric Canopy",
     "ar": "القبة الجيوديسية والمظلة البارامترية"
@@ -88,7 +64,7 @@
   },
   {
    "id": "villa-compound",
-   "category": "site",
+   "category": "architecture",
    "title": {
     "en": "Villa Compound Design Proposal",
     "ar": "مقترح تصميم مجمّع الفلل"
@@ -170,7 +146,7 @@
   },
   {
    "id": "urban-massing",
-   "category": "site",
+   "category": "architecture",
    "title": {
     "en": "Campus Urban Massing",
     "ar": "الكتلة العمرانية لمجمّع جامعي"
@@ -192,7 +168,7 @@
   },
   {
    "id": "towers",
-   "category": "exterior",
+   "category": "architecture",
    "title": {
     "en": "Residential Towers",
     "ar": "أبراج سكنية"
@@ -278,7 +254,7 @@
   },
   {
    "id": "classic-villa",
-   "category": "exterior",
+   "category": "architecture",
    "title": {
     "en": "Classical Villa Design",
     "ar": "تصميم فيلا كلاسيكية"
@@ -300,7 +276,7 @@
   },
   {
    "id": "landscape",
-   "category": "landscape",
+   "category": "architecture",
    "title": {
     "en": "Landscape & Garden Elements",
     "ar": "عناصر تنسيق الحدائق"
@@ -326,7 +302,7 @@
   },
   {
    "id": "robogeex",
-   "category": "space",
+   "category": "interior",
    "title": {
     "en": "RoboGeex MakerSpace — Design Layout Proposal",
     "ar": "روبوجيكس ماكر سبيس — مقترح توزيع التصميم"
