@@ -242,6 +242,56 @@
       { threshold: 0.2 }).observe(heroEl);
   }
 
+  // ---------- Orange dot that travels around each "View Project" button ----------
+  (function () {
+    if (reduceMotion) return;
+    var LAP = 3600;                       // ms per lap
+    var accent = (getComputedStyle(root).getPropertyValue('--gold') || '').trim() || '#E77218';
+    var t0 = performance.now();
+
+    // length of the rounded-rectangle outline
+    function perimLen(w, h) { var R = h / 2, L = Math.max(0, w - 2 * R); return 2 * L + 2 * Math.PI * R; }
+    // point on the outline, measured from the top-left of the button
+    function outlinePoint(w, h, s) {
+      var R = h / 2, L = Math.max(0, w - 2 * R), P = perimLen(w, h);
+      s = ((s % P) + P) % P;
+      var px, py;
+      if (s < L) { px = R + s; py = 0; }
+      else {
+        s -= L;
+        if (s < Math.PI * R) { var a = -Math.PI / 2 + s / R; px = R + L + R * Math.cos(a); py = R + R * Math.sin(a); }
+        else {
+          s -= Math.PI * R;
+          if (s < L) { px = R + L - s; py = h; }
+          else { s -= L; var c = Math.PI / 2 + s / R; px = R + R * Math.cos(c); py = R + R * Math.sin(c); }
+        }
+      }
+      return [px, py];
+    }
+    function makeDot(btn) {
+      var d = document.createElement('span');
+      d.className = 'orbit-dot';
+      d.setAttribute('aria-hidden', 'true');
+      btn.appendChild(d);
+      return d;
+    }
+    function frame(now) {
+      var btns = document.querySelectorAll('.view-btn');
+      for (var i = 0; i < btns.length; i++) {
+        var btn = btns[i];
+        if (!btn.offsetParent) continue;           // hidden (filtered or inside a closed dialog)
+        var w = btn.offsetWidth, h = btn.offsetHeight;
+        if (!w || !h) continue;
+        var d = btn.__orbit || (btn.__orbit = makeDot(btn));
+        var phase = ((now - t0) / LAP + i * 0.15) % 1;   // buttons are slightly out of step
+        var p = outlinePoint(w, h, phase * perimLen(w, h));
+        d.style.transform = 'translate(' + (p[0] - 5).toFixed(1) + 'px,' + (p[1] - 5).toFixed(1) + 'px)';
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  })();
+
   // ---------- Load projects ----------
   fetch('assets/data/projects.json')
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })

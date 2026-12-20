@@ -14,6 +14,14 @@ body::before{
 }
 @keyframes pattern-drift{to{background-position:360px 360px}}
 
+/* shared easing */
+:root{--ease:cubic-bezier(.2,.7,.1,1)}
+
+/* project cards: an orange line grows across the top edge when the card appears */
+.card::after{content:"";position:absolute;top:0;inset-inline:0;height:3px;z-index:1;pointer-events:none;
+  background:var(--gold);transform-origin:right center;transform:scaleX(0);transition:transform 1s var(--ease) .2s}
+.card.in::after{transform:scaleX(1)}
+
 /* project cards: outer gold glow, and a gold dot that keeps travelling around the card */
 .card{box-shadow:0 0 44px -4px rgba(231,114,24,.55)}
 .card::before,.stat::before{
@@ -31,15 +39,6 @@ body::before{
 .card.in{transition:opacity .7s ease,transform .45s ease,box-shadow .45s ease}
 .card.in:hover{transform:translateY(-4px);box-shadow:0 22px 44px -10px rgba(231,114,24,.6)}
 
-/* View Project: a tiny gold dot circles the button */
-.view-btn::before{
-  content:"";position:absolute;inset:-5px;z-index:-1;border-radius:8px;padding:2px;
-  background:conic-gradient(from var(--a),transparent 0deg 336deg,var(--gold) 344deg,transparent 352deg);
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
-  -webkit-mask-composite:xor;
-          mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
-  animation:spin-a 3s linear infinite;
-}
 
 /* hero text rises in once on load */
 .hero .kicker,.hero h1,.hero .sub,.hero .actions{animation:hero-rise .9s cubic-bezier(.2,.7,.2,1) both}
@@ -51,9 +50,10 @@ body::before{
 /* reduced-motion users get a static page */
 @media (prefers-reduced-motion:reduce){
   body::before{animation:none}
-  .card::before,.view-btn::before{animation:none}
+  .card::before{animation:none}
   .reveal{opacity:1;transform:none;transition:none}
   .card.in:hover{transform:none}
+  .card::after{transition:none;transform:scaleX(1)}
   .hero .kicker,.hero h1,.hero .sub,.hero .actions{animation:none}
   .card-img img{transition:none}
   .float-projects{transition:none}
@@ -71,3 +71,8 @@ body::before{
 @media (prefers-reduced-motion:reduce){
   .stat::before{animation:none}
 }
+
+/* orbiting orange dot around "View Project" buttons (positioned by app.js) */
+.view-btn .orbit-dot{position:absolute;left:0;top:0;width:10px;height:10px;margin:0;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 10px 3px var(--gold),0 0 22px 6px rgba(231,114,24,.45);
+  pointer-events:none;z-index:2;will-change:transform}
