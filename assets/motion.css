@@ -23,3 +23,13 @@ body::before{
   .reveal{opacity:1;transform:none;transition:none}
   .card-img img{transition:none}
 }
+
+/* View Project: gentle pulse to invite the click (not aggressive) */
+.view-btn{animation:view-pulse 2.8s ease-in-out infinite}
+@keyframes view-pulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(242,163,107,.55)}
+  50%{box-shadow:0 0 0 10px rgba(242,163,107,0)}
+}
+@media (prefers-reduced-motion:reduce){
+  .view-btn{animation:none}
+}

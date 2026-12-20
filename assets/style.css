@@ -131,3 +131,22 @@ footer{padding:30px 0;color:var(--muted);font-size:.88rem;text-align:center}
   .details dt{margin-top:12px}
   .pm-body{padding:28px 20px}
 }
+
+/* ---- experience numbers: plain cards matching the white section ---- */
+.stat{background:var(--off);border:1px solid var(--line);border-top:3px solid var(--gold);padding:26px 22px}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---- category description panel ---- */
+.cat-info{background:var(--white);border-inline-start:3px solid var(--gold);padding:22px 26px;margin:0 0 26px}
+.cat-info[hidden]{display:none}
+.cat-info h3{margin:0 0 8px;font-size:1.25rem;font-weight:800}
+.cat-info p{margin:0;color:var(--muted);max-width:820px}
+
+/* ---- View Project: soft orange button ---- */
+.view-btn{margin-top:auto;align-self:stretch;display:block;text-align:center;padding:12px 18px;background:#F2A36B;color:var(--charcoal);border:0;border-radius:2px;font:inherit;font-weight:700;font-size:.98rem;cursor:pointer;transition:background .3s,transform .2s}
+.view-btn:hover{background:#E8914F;transform:translateY(-1px)}
+.view-btn:focus-visible{outline:2px solid var(--charcoal);outline-offset:3px}
+
+/* ---- countries under the "3" stat ---- */
+.countries{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.countries li{background:var(--white);border:1px solid var(--line);padding:4px 12px;font-size:.88rem;font-weight:600;color:var(--charcoal)}

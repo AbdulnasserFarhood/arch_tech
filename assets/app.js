@@ -55,12 +55,20 @@
           <h3>${bi(p.title)}</h3>
           ${metaParts.length ? `<p class="meta">${metaParts.join(' · ')}</p>` : ''}
           <p class="desc">${bi(p.description)}</p>
-          <button class="btn-link" type="button" data-open="${esc(p.id)}">${bi({ en: 'View Project', ar: 'عرض المشروع' })}</button>
+          <button class="view-btn" type="button" data-open="${esc(p.id)}">${bi({ en: 'View Project', ar: 'عرض المشروع' })}</button>
         </div>
       </article>`;
     }).join('');
     grid.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => openProject(b.dataset.open)));
     grid.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+  }
+
+  function showCategoryInfo(f) {
+    const box = document.getElementById('cat-info');
+    if (!DATA || f === 'all') { box.hidden = true; box.innerHTML = ''; return; }
+    const c = catOf(f);
+    box.hidden = false;
+    box.innerHTML = `<h3>${bi(c)}</h3><p>${bi(c.description)}</p>`;
   }
 
   function applyFilter(f) {
@@ -70,6 +78,7 @@
       b.setAttribute('aria-pressed', String(on));
     });
     grid.querySelectorAll('.card').forEach(c => { c.hidden = !(f === 'all' || c.dataset.cat === f); });
+    showCategoryInfo(f);
     prefs.filter = f; savePrefs();
   }
 
@@ -153,6 +162,29 @@
       navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
     }), { rootMargin: '-45% 0px -50% 0px' });
     document.querySelectorAll('section[id]').forEach(s => spy.observe(s));
+  }
+
+  // ---------- Experience numbers: count up from 0 once, when visible ----------
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function countUp(el) {
+    const target = Number(el.dataset.count), suffix = el.dataset.suffix || '';
+    if (reduceMotion) { el.textContent = target + suffix; return; }
+    const dur = 1600, t0 = performance.now();
+    const step = now => {
+      const t = Math.min((now - t0) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - t, 3))) + suffix;
+      if (t < 1) requestAnimationFrame(step);
+    };
+    el.textContent = '0' + suffix;
+    requestAnimationFrame(step);
+  }
+  const nums = Array.from(document.querySelectorAll('.num[data-count]'));
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    nums.forEach(n => { n.textContent = '0' + (n.dataset.suffix || ''); });
+    const no = new IntersectionObserver((es, o) => es.forEach(en => {
+      if (en.isIntersecting) { countUp(en.target); o.unobserve(en.target); }
+    }), { threshold: 0.6 });
+    nums.forEach(n => no.observe(n));
   }
 
   // ---------- Load projects ----------
