@@ -258,6 +258,29 @@
     {
      "src": "assets/img/towers/17.webp",
      "caption": null
+    },
+    {
+     "src": "assets/img/towers/extra-01.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/extra-02.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/extra-03.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/extra-04.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/extra-05.webp",
+     "caption": {
+      "en": "Section & elevation — Crystal tower (SA 184)",
+      "ar": "مقطع وواجهة — Crystal tower (العقار SA 184)"
+     }
     }
    ]
   },
