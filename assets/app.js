@@ -95,9 +95,11 @@
   const lbcap = document.getElementById('lbcap');
   let list = [], idx = 0;
 
+  let curPid = null;
   function openProject(id) {
     const p = DATA.projects.find(x => x.id === id);
     if (!p) return;
+    curPid = id;
     document.getElementById('pm-meta').innerHTML = [bi(catOf(p.category)), p.location ? bi(p.location) : '', p.year ? esc(p.year) : '']
       .filter(Boolean).join(' · ');
     document.getElementById('pm-title').innerHTML = bi(p.title);
@@ -119,9 +121,17 @@
     } else {
       pmVideo.pause(); pmVideo.removeAttribute('src'); pmVideo.hidden = true; pmVideo.load();
     }
-    pm.showModal();
+    if (!pm.open) pm.showModal();
+    pm.scrollTop = 0;
   }
   pm.querySelector('.pm-close').addEventListener('click', () => pm.close());
+  function stepProject(step) {
+    const arr = DATA.projects;
+    const i = arr.findIndex(x => x.id === curPid);
+    openProject(arr[(i + step + arr.length) % arr.length].id);
+  }
+  document.getElementById('pm-prev').addEventListener('click', () => stepProject(-1));
+  document.getElementById('pm-next').addEventListener('click', () => stepProject(1));
   pm.addEventListener('click', e => { if (e.target === pm) pm.close(); });
   pm.addEventListener('close', () => pmVideo.pause());
 
@@ -185,6 +195,14 @@
       if (en.isIntersecting) { countUp(en.target); o.unobserve(en.target); }
     }), { threshold: 0.6 });
     nums.forEach(n => no.observe(n));
+  }
+
+  // ---------- Floating "Projects" button: shows after the hero ----------
+  const floatBtn = document.getElementById('float-projects');
+  const heroEl = document.getElementById('top');
+  if (floatBtn && heroEl && 'IntersectionObserver' in window) {
+    new IntersectionObserver(es => es.forEach(en => floatBtn.classList.toggle('show', !en.isIntersecting)),
+      { threshold: 0.2 }).observe(heroEl);
   }
 
   // ---------- Load projects ----------
