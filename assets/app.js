@@ -60,15 +60,18 @@
 
   // three category cards; each opens a dialog listing its projects
   function categoryCardHTML(c) {
-    const n = DATA.projects.filter(p => p.category === c.key).length;
+    const items = DATA.projects.filter(p => p.category === c.key);
+    const n = items.length;
+    const cover = c.cover || (items[0] ? items[0].cover : '');
+    const count = { en: n === 1 ? '1 project' : n + ' projects', ar: n === 1 ? 'مشروع واحد' : n + ' مشاريع' };
     return `
     <article class="card cat-card reveal" data-cat="${esc(c.key)}">
       <button class="card-img" type="button" data-cat-open="${esc(c.key)}" aria-label="${esc(c.en)}">
-        <img src="${esc(c.cover)}" alt="${esc(c.en)}" loading="lazy">
+        <img src="${esc(cover)}" alt="${esc(c.en)}" loading="lazy">
       </button>
       <div class="card-body">
         <h3>${bi(c)}</h3>
-        <p class="meta">${bi({ en: n + ' projects', ar: n + ' مشاريع' })}</p>
+        <p class="meta">${bi(count)}</p>
         <p class="desc">${bi(c.description)}</p>
         <button class="view-btn" type="button" data-cat-open="${esc(c.key)}">${bi({ en: 'View Projects', ar: 'عرض المشاريع' })}</button>
       </div>
