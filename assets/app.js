@@ -58,18 +58,38 @@
     </article>`;
   }
 
-  // each category: its heading and description, then its projects underneath
+  // three category cards; each opens a dialog listing its projects
+  function categoryCardHTML(c) {
+    const n = DATA.projects.filter(p => p.category === c.key).length;
+    return `
+    <article class="card cat-card reveal" data-cat="${esc(c.key)}">
+      <button class="card-img" type="button" data-cat-open="${esc(c.key)}" aria-label="${esc(c.en)}">
+        <img src="${esc(c.cover)}" alt="${esc(c.en)}" loading="lazy">
+      </button>
+      <div class="card-body">
+        <h3>${bi(c)}</h3>
+        <p class="meta">${bi({ en: n + ' projects', ar: n + ' مشاريع' })}</p>
+        <p class="desc">${bi(c.description)}</p>
+        <button class="view-btn" type="button" data-cat-open="${esc(c.key)}">${bi({ en: 'View Projects', ar: 'عرض المشاريع' })}</button>
+      </div>
+    </article>`;
+  }
   function renderCards() {
-    groupsEl.innerHTML = DATA.categories.map(c => {
-      const items = DATA.projects.filter(p => p.category === c.key);
-      return `
-      <section class="cat-group" data-cat="${esc(c.key)}">
-        <header class="cat-head"><h3>${bi(c)}</h3><p>${bi(c.description)}</p></header>
-        <div class="grid">${items.map(cardHTML).join('')}</div>
-      </section>`;
-    }).join('');
-    groupsEl.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => openProject(b.dataset.open)));
+    groupsEl.innerHTML = `<div class="grid">${DATA.categories.map(categoryCardHTML).join('')}</div>`;
+    groupsEl.querySelectorAll('[data-cat-open]').forEach(b => b.addEventListener('click', () => openCategory(b.dataset.catOpen)));
     groupsEl.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+  }
+  function openCategory(key) {
+    const c = catOf(key);
+    if (!c) return;
+    document.getElementById('cm-title').innerHTML = bi(c);
+    document.getElementById('cm-desc').innerHTML = bi(c.description);
+    const box = document.getElementById('cm-grid');
+    box.innerHTML = DATA.projects.filter(p => p.category === key).map(cardHTML).join('');
+    box.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => { cm.close(); openProject(b.dataset.open); }));
+    box.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+    if (!cm.open) cm.showModal();
+    cm.scrollTop = 0;
   }
 
   function showCategoryInfo(f) {
@@ -86,8 +106,8 @@
       b.classList.toggle('active', on);
       b.setAttribute('aria-pressed', String(on));
     });
-    document.querySelectorAll('#groups .cat-group').forEach(g => {
-      g.hidden = !(f === 'all' || g.dataset.cat === f);
+    document.querySelectorAll('#groups .cat-card').forEach(c => {
+      c.hidden = !(f === 'all' || c.dataset.cat === f);
     });
     prefs.filter = f; savePrefs();
   }
@@ -144,6 +164,10 @@
   document.getElementById('pm-next').addEventListener('click', () => stepProject(1));
   pm.addEventListener('click', e => { if (e.target === pm) pm.close(); });
   pm.addEventListener('close', () => pmVideo.pause());
+
+  const cm = document.getElementById('cm');
+  cm.querySelector('.pm-close').addEventListener('click', () => cm.close());
+  cm.addEventListener('click', e => { if (e.target === cm) cm.close(); });
 
   // ---------- Lightbox: arrows, swipe, Esc, counter ----------
   function show(i) {

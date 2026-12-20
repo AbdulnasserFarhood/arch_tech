@@ -143,8 +143,8 @@ footer{padding:30px 0;color:var(--muted);font-size:.88rem;text-align:center}
 .cat-info p{margin:0;color:var(--muted);max-width:820px}
 
 /* ---- View Project: soft orange button ---- */
-.view-btn{margin-top:auto;align-self:stretch;display:block;text-align:center;padding:12px 18px;background:#9ED3F5;color:var(--charcoal);border:0;border-radius:2px;box-shadow:0 0 18px -2px rgba(158,211,245,.85);position:relative;isolation:isolate;font:inherit;font-weight:700;font-size:.98rem;cursor:pointer;transition:background .3s,transform .2s}
-.view-btn:hover{background:#7EC2EC;transform:translateY(-1px)}
+.view-btn{margin-top:auto;align-self:stretch;display:block;text-align:center;padding:12px 18px;background:var(--charcoal);color:var(--white);border:0;border-radius:2px;box-shadow:0 0 18px -2px rgba(42,24,70,.55);position:relative;isolation:isolate;font:inherit;font-weight:700;font-size:.98rem;cursor:pointer;transition:background .3s,transform .2s}
+.view-btn:hover{background:#3F2766;transform:translateY(-1px)}
 .view-btn:focus-visible{outline:2px solid var(--charcoal);outline-offset:3px}
 
 /* ---- countries under the "3" stat ---- */
@@ -183,3 +183,10 @@ footer{padding:30px 0;color:var(--muted);font-size:.88rem;text-align:center}
 .stat{position:relative;isolation:isolate;background:var(--off);border:0;border-top:0;padding:26px 22px;box-shadow:0 0 40px -8px rgba(242,163,107,.28)}
 .stat-icon{display:block;width:44px;height:44px;margin-bottom:14px;color:var(--gold)}
 .stat-icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---- category dialog ---- */
+#cm{width:min(1100px,94vw);max-height:90vh;background:var(--off);overflow:auto;border:none;padding:0;color:var(--charcoal)}
+#cm::backdrop{background:rgba(20,10,35,.7)}
+.cm-body{padding:36px 32px}
+.cm-body h2{margin:0 0 10px;font-size:1.7rem;font-weight:800}
+.cm-body .desc{color:var(--muted);max-width:760px;margin:0 0 24px;display:block;-webkit-line-clamp:unset}

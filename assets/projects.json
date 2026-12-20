@@ -7,7 +7,8 @@
    "description": {
     "en": "Architectural design of residential and commercial towers, villas and facades, the villa compound, urban planning and landscape design.",
     "ar": "التصميم المعماري للأبراج السكنية والتجارية، والفلل والواجهات، ومجمّع الفلل، والتخطيط العمراني وتصميم اللاندسكيب."
-   }
+   },
+   "cover": "assets/img/towers/01.webp"
   },
   {
    "key": "technical",
@@ -16,7 +17,8 @@
    "description": {
     "en": "Plans, sections, 2D drawings and execution details, prepared as technical documentation for design approval and site execution.",
     "ar": "المساقط والمقاطع والرسومات ثنائية الأبعاد والتفاصيل التنفيذية، تُعدّ كتوثيق فني لاعتماد التصميم وتنفيذه في الموقع."
-   }
+   },
+   "cover": "assets/img/technical/03.webp"
   },
   {
    "key": "interior",
@@ -25,7 +27,8 @@
    "description": {
     "en": "Interior design for apartments, offices and halls, including the distribution of spaces and furniture.",
     "ar": "التصميم الداخلي للشقق والمكاتب والقاعات، مع توزيع الفراغات والأثاث."
-   }
+   },
+   "cover": "assets/img/robogeex/06.webp"
   }
  ],
  "projects": [
