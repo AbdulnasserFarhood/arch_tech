@@ -238,3 +238,8 @@ html[dir="rtl"] .lead-hl::after{transform-origin:right center}
 .skill-chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 0;padding:0}
 .skill-chips li{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600;color:var(--charcoal);transition:transform .3s ease,border-color .3s,box-shadow .3s}
 .skill-chips li:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 10px 22px -12px rgba(231,114,24,.6)}
+
+/* ---- experience cards: frosted glass (semi-transparent with a blur behind) ---- */
+.stat{backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.35)}
+.stat:nth-child(odd){background:rgba(42,24,70,.8)}
+.stat:nth-child(even){background:rgba(231,114,24,.8)}
