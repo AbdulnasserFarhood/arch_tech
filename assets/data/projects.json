@@ -319,14 +319,17 @@
    "id": "robogeex",
    "category": "interior",
    "title": {
-    "en": "RoboGeex MakerSpace — Design Layout Proposal",
-    "ar": "روبوجيكس ماكر سبيس — مقترح توزيع التصميم"
+    "en": "RoboGeex MakerSpace — Saudi Arabia",
+    "ar": "روبوجيكس ماكر سبيس — السعودية"
    },
    "description": {
-    "en": "Space-planning package for an educational makerspace: chess hall, board games room, robotics training room, management office and VIP room, from dimensioned plans and zoning diagrams through 2D and 3D visualizations, with flexible furniture studies.",
-    "ar": "حزمة توزيع مساحات لمساحة تعليمية للابتكار: قاعة الشطرنج، وغرفة الألعاب اللوحية، وغرفة تدريب الروبوتات، والمكتب الإداري، وغرفة VIP، من المساقط المكوتة ومخططات التقسيم حتى التصورات ثنائية وثلاثية الأبعاد، مع دراسات لتوزيع الأثاث المرن."
+    "en": "The project covered the space layout of a defined area in Saudi Arabia, with suitable furniture for each function. The design was approved and implemented, including interior furniture design, with a study of each space's function and how it is used.",
+    "ar": "شمل المشروع دراسة توزيع فراغات محددة ضمن مساحة محددة في السعودية، مع توزيع الفرش المناسب لكل وظيفة. تم اعتماد التصميم وتنفيذه، بما في ذلك تصميم الفرش الداخلي، مع دراسة وظيفة الفراغات واستخدام كل منها."
    },
-   "location": null,
+   "location": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
    "year": null,
    "cover": "assets/img/robogeex/06.webp",
    "video": null,
@@ -533,14 +536,17 @@
    "id": "interior",
    "category": "interior",
    "title": {
-    "en": "Residential Interior Design",
-    "ar": "التصميم الداخلي السكني"
+    "en": "Residential Interior Design — Damascus & Lebanon",
+    "ar": "التصميم الداخلي السكني — دمشق ولبنان"
    },
    "description": {
-    "en": "Living, dining and kitchen concepts with warm material palettes, wood slat features, layered lighting and contemporary furniture.",
-    "ar": "مفاهيم لغرف المعيشة والطعام والمطبخ، بلوحات مواد دافئة، وألواح خشبية، وإضاءة متعددة الطبقات، وأثاث معاصر."
+    "en": "Interior spaces design in Damascus and Lebanon according to the owner's requirements and the size of the home, with a study of space, circulation, furniture and lighting, and delivery of all required drawings.",
+    "ar": "تصميم فراغات داخلية في دمشق ولبنان حسب متطلبات المالك ومساحة البيت، مع دراسة الفراغ والحركة والفرش والإضاءة، وتسليم كافة المخططات المطلوبة."
    },
-   "location": null,
+   "location": {
+    "en": "Damascus & Lebanon",
+    "ar": "دمشق ولبنان"
+   },
    "year": null,
    "cover": "assets/img/interior/04.webp",
    "video": null,
