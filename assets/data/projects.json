@@ -40,8 +40,8 @@
     "ar": "القبة الجيوديسية والمظلة البارامترية"
    },
    "description": {
-    "en": "2D execution drawings and structural studies: a geodesic dome exhibition cover and a parametric wave canopy for parking, with plans, sections and connection details.",
-    "ar": "رسومات تنفيذية ودراسات إنشائية ثنائية الأبعاد: غطاء قبة جيوديسية لمعرض، ومظلة موجية بارامترية لموقف سيارات، مع المساقط والمقاطع وتفاصيل الوصلات."
+    "en": "Executive drawings showing the level of detail each project requires: a geodesic dome exhibition cover for a car showroom and a parametric wave canopy for a car park, with plans, sections and connection details.",
+    "ar": "رسومات تنفيذية تُظهر إتقان التفاصيل والتفاصيل التنفيذية الضرورية لكل مشروع: غطاء قبة جيوديسية لمعرض سيارات، ومظلة موجية لباركينغ سيارات، مع المساقط والمقاطع وتفاصيل الوصلات."
    },
    "location": null,
    "year": null,
@@ -605,6 +605,50 @@
     },
     {
      "src": "assets/img/interior/14.webp",
+     "caption": null
+    }
+   ]
+  },
+  {
+   "id": "drawing-model",
+   "category": "technical",
+   "title": {
+    "en": "Apartment Layout — Furnished Plan",
+    "ar": "مخطط شقة — مسقط مفروش"
+   },
+   "description": {
+    "en": "Dimensioned furnished plan of a residential apartment showing the living room with an L-shaped sofa and coffee table, a second seating area, and the kitchen with its counters and appliances.",
+    "ar": "مخطط مكوّت ومفروش لشقة سكنية، يوضح غرفة المعيشة بكنبة على شكل L وطاولة القهوة، ومنطقة جلوس ثانية، والمطبخ بأغراضه وأجهزته."
+   },
+   "location": null,
+   "year": null,
+   "video": null,
+   "cover": "assets/img/drawing-model/drawing-model-01.webp",
+   "images": [
+    {
+     "src": "assets/img/drawing-model/drawing-model-01.webp",
+     "caption": null
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "category": "technical",
+   "title": {
+    "en": "Kitchen Detail Plan",
+    "ar": "مخطط المطبخ"
+   },
+   "description": {
+    "en": "Dimensioned plan of the apartment with a detailed kitchen layout: counters, sink, cooktop and appliances, plus a dining table with chairs in the adjoining space.",
+    "ar": "مخطط مكوّت للشقة مع تفصيل المطبخ: الكاونترات والمغسلة والطباخ والأجهزة، إضافةً إلى طاولة طعام بكراسيها في الفراغ المجاور."
+   },
+   "location": null,
+   "year": null,
+   "video": null,
+   "cover": "assets/img/kitchen/kitchen-01.webp",
+   "images": [
+    {
+     "src": "assets/img/kitchen/kitchen-01.webp",
      "caption": null
     }
    ]
