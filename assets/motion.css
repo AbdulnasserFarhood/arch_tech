@@ -1,0 +1,25 @@
+/* motion.css — restrained motion. Nothing flashy: subtle reveal + faint drawing grid. */
+
+/* faint architectural grid behind the page, very slow drift */
+body{position:relative}
+body::before{
+  content:"";position:fixed;inset:-60px;z-index:-1;pointer-events:none;opacity:.55;
+  background-image:
+    linear-gradient(rgba(165,141,85,.09) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(165,141,85,.09) 1px,transparent 1px);
+  background-size:72px 72px;
+  -webkit-mask-image:radial-gradient(ellipse at center,#000 35%,transparent 80%);
+          mask-image:radial-gradient(ellipse at center,#000 35%,transparent 80%);
+  animation:grid-drift 80s linear infinite;
+}
+@keyframes grid-drift{to{background-position:72px 72px}}
+
+/* cards and stats fade up once when they enter the screen */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  body::before{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  .card-img img{transition:none}
+}

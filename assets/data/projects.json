@@ -1,0 +1,592 @@
+{
+ "categories": [
+  {
+   "key": "plans",
+   "en": "Architectural Plans & 2D Drawings",
+   "ar": "المخططات المعمارية والرسومات ثنائية الأبعاد"
+  },
+  {
+   "key": "exterior",
+   "en": "Exterior Design",
+   "ar": "التصميم الخارجي"
+  },
+  {
+   "key": "site",
+   "en": "Site Planning",
+   "ar": "تخطيط الموقع"
+  },
+  {
+   "key": "landscape",
+   "en": "Landscape Design",
+   "ar": "تصميم الحدائق"
+  },
+  {
+   "key": "space",
+   "en": "Space Planning",
+   "ar": "توزيع المساحات"
+  },
+  {
+   "key": "interior",
+   "en": "Interior Design",
+   "ar": "التصميم الداخلي"
+  }
+ ],
+ "projects": [
+  {
+   "id": "technical",
+   "category": "plans",
+   "title": {
+    "en": "Geodesic Dome & Parametric Canopy",
+    "ar": "القبة الجيوديسية والمظلة البارامترية"
+   },
+   "description": {
+    "en": "2D execution drawings and structural studies: a geodesic dome exhibition cover and a parametric wave canopy for parking, with plans, sections and connection details.",
+    "ar": "رسومات تنفيذية ودراسات إنشائية ثنائية الأبعاد: غطاء قبة جيوديسية لمعرض، ومظلة موجية بارامترية لموقف سيارات، مع المساقط والمقاطع وتفاصيل الوصلات."
+   },
+   "location": null,
+   "year": null,
+   "cover": "assets/img/technical/03.webp",
+   "video": null,
+   "images": [
+    {
+     "src": "assets/img/technical/01.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/technical/02.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/technical/03.webp",
+     "caption": null
+    }
+   ]
+  },
+  {
+   "id": "villa-compound",
+   "category": "site",
+   "title": {
+    "en": "Villa Compound Design Proposal",
+    "ar": "مقترح تصميم مجمّع الفلل"
+   },
+   "description": {
+    "en": "Three site-planning options for a private villa compound: 12 equal villas, two larger villas at the two ends of the site, or 10 villas for more private space. Includes zoning, master plan, entrance buffer and security point.",
+    "ar": "ثلاثة خيارات لتخطيط موقع مجمّع فلل خاص: 12 فيلا متساوية، أو فيلتين أكبر عند طرفي الموقع، أو 10 فلل لمساحات خاصة أكبر. يشمل التقسيم والمخطط العام وحزام المدخل الأخضر ونقطة الأمن."
+   },
+   "location": null,
+   "year": null,
+   "cover": "assets/img/villa-compound/14.webp",
+   "video": null,
+   "images": [
+    {
+     "src": "assets/img/villa-compound/01.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/02.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/03.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/04.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/05.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/06.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/07.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/08.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/09.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/10.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/11.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/12.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/13.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/14.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/15.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/villa-compound/16.webp",
+     "caption": null
+    }
+   ]
+  },
+  {
+   "id": "urban-massing",
+   "category": "site",
+   "title": {
+    "en": "Campus Urban Massing",
+    "ar": "الكتلة العمرانية لمجمّع جامعي"
+   },
+   "description": {
+    "en": "Campus-scale urban massing study showing building blocks and landscaped open spaces.",
+    "ar": "دراسة كتل عمرانية على مستوى مجمّع، تُظهر المباني والمساحات المفتوحة المنسقة."
+   },
+   "location": null,
+   "year": null,
+   "cover": "assets/img/urban-massing/01.webp",
+   "video": null,
+   "images": [
+    {
+     "src": "assets/img/urban-massing/01.webp",
+     "caption": null
+    }
+   ]
+  },
+  {
+   "id": "towers",
+   "category": "exterior",
+   "title": {
+    "en": "Residential Towers",
+    "ar": "أبراج سكنية"
+   },
+   "description": {
+    "en": "High-rise residential facade and tower studies with cantilevered balconies, planted terraces and a sculpted structural frame.",
+    "ar": "دراسات واجهات وأبراج سكنية مرتفعة، بشرفات بارزة وتراسات مزروعة وهيكل إنشائي منحوت."
+   },
+   "location": null,
+   "year": null,
+   "cover": "assets/img/towers/01.webp",
+   "video": "assets/video/project-video.mp4",
+   "images": [
+    {
+     "src": "assets/img/towers/01.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/02.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/03.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/04.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/05.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/06.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/07.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/08.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/09.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/10.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/11.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/12.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/13.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/14.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/15.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/16.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/towers/17.webp",
+     "caption": null
+    }
+   ]
+  },
+  {
+   "id": "classic-villa",
+   "category": "exterior",
+   "title": {
+    "en": "Classical Villa Design",
+    "ar": "تصميم فيلا كلاسيكية"
+   },
+   "description": {
+    "en": "Classical villa exterior with arched openings, decorative stone panels, a rooftop railing and a pool terrace.",
+    "ar": "واجهة فيلا كلاسيكية بفتحات مقوّسة وألواح حجرية زخرفية ودرابزين على السطح وتراس مسبح."
+   },
+   "location": null,
+   "year": null,
+   "cover": "assets/img/classic-villa/01.webp",
+   "video": null,
+   "images": [
+    {
+     "src": "assets/img/classic-villa/01.webp",
+     "caption": null
+    }
+   ]
+  },
+  {
+   "id": "landscape",
+   "category": "landscape",
+   "title": {
+    "en": "Landscape & Garden Elements",
+    "ar": "عناصر تنسيق الحدائق"
+   },
+   "description": {
+    "en": "Outdoor courtyard landscape: a perforated concrete screen, planted beds, water features and garden benches.",
+    "ar": "تنسيق فناء خارجي: جدار خرساني مثقّب، وأحواض نباتية، ومسطحات مائية، ومقاعد حديقة."
+   },
+   "location": null,
+   "year": null,
+   "cover": "assets/img/landscape/02.webp",
+   "video": null,
+   "images": [
+    {
+     "src": "assets/img/landscape/01.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/landscape/02.webp",
+     "caption": null
+    }
+   ]
+  },
+  {
+   "id": "robogeex",
+   "category": "space",
+   "title": {
+    "en": "RoboGeex MakerSpace — Design Layout Proposal",
+    "ar": "روبوجيكس ماكر سبيس — مقترح توزيع التصميم"
+   },
+   "description": {
+    "en": "Space-planning package for an educational makerspace: chess hall, board games room, robotics training room, management office and VIP room, from dimensioned plans and zoning diagrams through 2D and 3D visualizations, with flexible furniture studies.",
+    "ar": "حزمة توزيع مساحات لمساحة تعليمية للابتكار: قاعة الشطرنج، وغرفة الألعاب اللوحية، وغرفة تدريب الروبوتات، والمكتب الإداري، وغرفة VIP، من المساقط المكوتة ومخططات التقسيم حتى التصورات ثنائية وثلاثية الأبعاد، مع دراسات لتوزيع الأثاث المرن."
+   },
+   "location": null,
+   "year": null,
+   "cover": "assets/img/robogeex/06.webp",
+   "video": null,
+   "images": [
+    {
+     "src": "assets/img/robogeex/01.webp",
+     "caption": {
+      "en": "Chess Room · Plan",
+      "ar": "غرفة الشطرنج · مسقط أفقي"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/02.webp",
+     "caption": {
+      "en": "Chess Room · Plan",
+      "ar": "غرفة الشطرنج · مسقط أفقي"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/03.webp",
+     "caption": {
+      "en": "Chess Room · Zoning plan",
+      "ar": "غرفة الشطرنج · مخطط تقسيم المناطق"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/04.webp",
+     "caption": {
+      "en": "Chess Room · 2D visualization",
+      "ar": "غرفة الشطرنج · تصوير ثنائي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/05.webp",
+     "caption": {
+      "en": "Chess Room · 3D visualization",
+      "ar": "غرفة الشطرنج · تصوير ثلاثي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/06.webp",
+     "caption": {
+      "en": "Chess Room · 3D visualization",
+      "ar": "غرفة الشطرنج · تصوير ثلاثي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/07.webp",
+     "caption": {
+      "en": "Board Games Room · Plan",
+      "ar": "غرفة الألعاب اللوحية · مسقط أفقي"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/08.webp",
+     "caption": {
+      "en": "Board Games Room · Plan",
+      "ar": "غرفة الألعاب اللوحية · مسقط أفقي"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/09.webp",
+     "caption": {
+      "en": "Board Games Room · Zoning plan",
+      "ar": "غرفة الألعاب اللوحية · مخطط تقسيم المناطق"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/10.webp",
+     "caption": {
+      "en": "Board Games Room · 2D visualization",
+      "ar": "غرفة الألعاب اللوحية · تصوير ثنائي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/11.webp",
+     "caption": {
+      "en": "Board Games Room · 2D visualization",
+      "ar": "غرفة الألعاب اللوحية · تصوير ثنائي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/12.webp",
+     "caption": {
+      "en": "Board Games Room · 3D visualization",
+      "ar": "غرفة الألعاب اللوحية · تصوير ثلاثي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/13.webp",
+     "caption": {
+      "en": "Management Office · Plan",
+      "ar": "المكتب الإداري · مسقط أفقي"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/14.webp",
+     "caption": {
+      "en": "Management Office · Zoning plan",
+      "ar": "المكتب الإداري · مخطط تقسيم المناطق"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/15.webp",
+     "caption": {
+      "en": "Management Office · 2D & 3D visualization",
+      "ar": "المكتب الإداري · تصوير ثنائي وثلاثي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/16.webp",
+     "caption": {
+      "en": "Management Office · 2D & 3D visualization",
+      "ar": "المكتب الإداري · تصوير ثنائي وثلاثي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/17.webp",
+     "caption": {
+      "en": "VIP Room · Zoning plan",
+      "ar": "غرفة VIP · مخطط تقسيم المناطق"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/18.webp",
+     "caption": {
+      "en": "VIP Room · 2D visualization",
+      "ar": "غرفة VIP · تصوير ثنائي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/19.webp",
+     "caption": {
+      "en": "VIP Room · 3D visualization",
+      "ar": "غرفة VIP · تصوير ثلاثي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/20.webp",
+     "caption": {
+      "en": "VIP Room · 3D visualization",
+      "ar": "غرفة VIP · تصوير ثلاثي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/21.webp",
+     "caption": {
+      "en": "Training Room · Plan",
+      "ar": "غرفة التدريب · مسقط أفقي"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/22.webp",
+     "caption": {
+      "en": "Training Room · Plan",
+      "ar": "غرفة التدريب · مسقط أفقي"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/23.webp",
+     "caption": {
+      "en": "Training Room · Plan",
+      "ar": "غرفة التدريب · مسقط أفقي"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/24.webp",
+     "caption": {
+      "en": "Training Room · Zoning plan",
+      "ar": "غرفة التدريب · مخطط تقسيم المناطق"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/25.webp",
+     "caption": {
+      "en": "Training Room · 2D visualization",
+      "ar": "غرفة التدريب · تصوير ثنائي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/26.webp",
+     "caption": {
+      "en": "Training Room · 3D visualization",
+      "ar": "غرفة التدريب · تصوير ثلاثي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/27.webp",
+     "caption": {
+      "en": "Training Room · 3D visualization",
+      "ar": "غرفة التدريب · تصوير ثلاثي الأبعاد"
+     }
+    },
+    {
+     "src": "assets/img/robogeex/28.webp",
+     "caption": {
+      "en": "Training Room · Flexible furniture layouts",
+      "ar": "غرفة التدريب · توزيعات أثاث مرنة"
+     }
+    }
+   ]
+  },
+  {
+   "id": "interior",
+   "category": "interior",
+   "title": {
+    "en": "Residential Interior Design",
+    "ar": "التصميم الداخلي السكني"
+   },
+   "description": {
+    "en": "Living, dining and kitchen concepts with warm material palettes, wood slat features, layered lighting and contemporary furniture.",
+    "ar": "مفاهيم لغرف المعيشة والطعام والمطبخ، بلوحات مواد دافئة، وألواح خشبية، وإضاءة متعددة الطبقات، وأثاث معاصر."
+   },
+   "location": null,
+   "year": null,
+   "cover": "assets/img/interior/04.webp",
+   "video": null,
+   "images": [
+    {
+     "src": "assets/img/interior/01.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/02.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/03.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/04.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/05.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/06.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/07.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/08.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/09.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/10.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/11.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/12.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/13.webp",
+     "caption": null
+    },
+    {
+     "src": "assets/img/interior/14.webp",
+     "caption": null
+    }
+   ]
+  }
+ ]
+}
