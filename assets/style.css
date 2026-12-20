@@ -1,11 +1,11 @@
 /* arch - tech / Esraa Saleh portfolio — minimal architectural design */
 :root{
-  --charcoal:#202020;
-  --off:#F5F3EE;
-  --gold:#A58D55;
+  --charcoal:#2A1846;   /* deep purple: hero, headings, buttons */
+  --off:#F4F1F9;        /* lavender off-white background */
+  --gold:#F2A36B;       /* accent orange (dots, lines, glow) */
   --white:#FFFFFF;
-  --muted:#6E6A62;
-  --line:#E2DDD2;
+  --muted:#6B5F7A;
+  --line:#DDD5EA;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -178,3 +178,8 @@ footer{padding:30px 0;color:var(--muted);font-size:.88rem;text-align:center}
 .cat-head{border-inline-start:3px solid var(--gold);padding-inline-start:18px;margin-bottom:6px}
 .cat-head h3{margin:0 0 6px;font-size:1.5rem;font-weight:800}
 .cat-head p{margin:0;color:var(--muted);max-width:820px}
+
+/* ---- experience stat cards: icon + space for the moving dot and glow ---- */
+.stat{position:relative;isolation:isolate;background:var(--off);border:0;border-top:0;padding:26px 22px;box-shadow:0 0 40px -8px rgba(242,163,107,.28)}
+.stat-icon{display:block;width:44px;height:44px;margin-bottom:14px;color:var(--gold)}
+.stat-icon svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}

@@ -9,8 +9,8 @@ body{position:relative}
 body::before{
   content:"";position:fixed;inset:-60px;z-index:-1;pointer-events:none;opacity:.55;
   background-image:
-    linear-gradient(rgba(165,141,85,.09) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(165,141,85,.09) 1px,transparent 1px);
+    linear-gradient(rgba(242,163,107,.09) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(242,163,107,.09) 1px,transparent 1px);
   background-size:72px 72px;
   -webkit-mask-image:radial-gradient(ellipse at center,#000 35%,transparent 80%);
           mask-image:radial-gradient(ellipse at center,#000 35%,transparent 80%);
@@ -19,8 +19,8 @@ body::before{
 @keyframes grid-drift{to{background-position:72px 72px}}
 
 /* project cards: outer gold glow, and a gold dot that keeps travelling around the card */
-.card{box-shadow:0 0 44px -4px rgba(165,141,85,.55)}
-.card::before{
+.card{box-shadow:0 0 44px -4px rgba(242,163,107,.55)}
+.card::before,.stat::before{
   content:"";position:absolute;inset:-3px;z-index:-1;border-radius:4px;padding:2px;
   background:conic-gradient(from var(--a),transparent 0deg 346deg,var(--gold) 352deg,transparent 358deg);
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
@@ -33,7 +33,7 @@ body::before{
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 .card.in{transition:opacity .7s ease,transform .45s ease,box-shadow .45s ease}
-.card.in:hover{transform:translateY(-4px);box-shadow:0 22px 44px -10px rgba(165,141,85,.6)}
+.card.in:hover{transform:translateY(-4px);box-shadow:0 22px 44px -10px rgba(242,163,107,.6)}
 
 /* View Project: a tiny gold dot circles the button */
 .view-btn::before{
@@ -61,4 +61,17 @@ body::before{
   .hero .kicker,.hero h1,.hero .sub,.hero .actions{animation:none}
   .card-img img{transition:none}
   .float-projects{transition:none}
+}
+
+/* experience stat cards: a small orange dot travels around each card */
+.stat::before{
+  content:"";position:absolute;inset:-3px;z-index:-1;border-radius:4px;padding:2px;
+  background:conic-gradient(from var(--a),transparent 0deg 346deg,var(--gold) 352deg,transparent 358deg);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+          mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+  animation:spin-a 4s linear infinite;
+}
+@media (prefers-reduced-motion:reduce){
+  .stat::before{animation:none}
 }
