@@ -15,8 +15,8 @@
    "en": "Technical Drawings",
    "ar": "المخططات والتفاصيل الهندسية",
    "description": {
-    "en": "Plans, sections, 2D drawings and execution details, prepared as technical documentation for design approval and site execution.",
-    "ar": "المساقط والمقاطع والرسومات ثنائية الأبعاد والتفاصيل التنفيذية، تُعدّ كتوثيق فني لاعتماد التصميم وتنفيذه في الموقع."
+    "en": "Technical drawings and executive details. Two 2D projects show the level of detail each project requires: a geodesic dome exhibition cover for a car showroom and a parametric canopy for a car park. Also plans for residential buildings and the distribution of interior spaces, and architectural licensing drawings in Arteez, Rural Damascus, all designed and delivered.",
+    "ar": "المخططات والتفاصيل المعمارية، وتشمل مشروعين ثنائيي الأبعاد يُظهران إتقان التفاصيل والتفاصيل التنفيذية الضرورية لكل مشروع: معرض سيارات ومظلة لباركينغ سيارات. إضافةً إلى مخططات لرفع أبنية سكنية وتوزيع الفراغات الداخلية، ورخص معمارية في عرطوز، ريف دمشق، تم تصميم وتسليم جميع المخططات اللازمة لها."
    },
    "cover": "assets/img/technical/03.webp"
   },
@@ -650,6 +650,69 @@
     {
      "src": "assets/img/kitchen/kitchen-01.webp",
      "caption": null
+    }
+   ]
+  },
+  {
+   "id": "licensing",
+   "category": "technical",
+   "title": {
+    "en": "Architectural Licensing Package — Arteez, Rural Damascus",
+    "ar": "حزمة الترخيص المعماري — عرطوز، ريف دمشق"
+   },
+   "description": {
+    "en": "Architectural licensing project in Arteez, Rural Damascus. All drawings required for the licence were designed and delivered: third-floor and ground-floor plans, ground and typical floor plans, sections, facades and cladding elevations.",
+    "ar": "رخصة معمارية في عرطوز، ريف دمشق. تم تصميم وتسليم جميع المخططات اللازمة للترخيص، بما فيها مساقط الطابق الثالث والأرضي، ومساقط الطابق الأرضي والطوابق المتكررة، والمقاطع، والواجهات وواجهات الكسوة."
+   },
+   "location": {
+    "en": "Arteez, Rural Damascus, Syria",
+    "ar": "عرطوز، ريف دمشق، سوريا"
+   },
+   "year": null,
+   "video": null,
+   "cover": "assets/img/licensing/licensing-05.webp",
+   "images": [
+    {
+     "src": "assets/img/licensing/licensing-01.webp",
+     "caption": {
+      "en": "Third floor — office plan",
+      "ar": "الطابق الثالث — مسقط المكاتب"
+     }
+    },
+    {
+     "src": "assets/img/licensing/licensing-02.webp",
+     "caption": {
+      "en": "Ground floor — commercial plan",
+      "ar": "الطابق الأرضي — مسقط تجاري"
+     }
+    },
+    {
+     "src": "assets/img/licensing/licensing-03.webp",
+     "caption": {
+      "en": "Ground and typical floor plans",
+      "ar": "مساقط الطابق الأرضي والطوابق المتكررة"
+     }
+    },
+    {
+     "src": "assets/img/licensing/licensing-04.webp",
+     "caption": {
+      "en": "Sections A-A and B-B",
+      "ar": "المقاطع A-A وB-B"
+     }
+    },
+    {
+     "src": "assets/img/licensing/licensing-05.webp",
+     "caption": {
+      "en": "Main and north facades",
+      "ar": "الواجهة الرئيسية والشمالية"
+     }
+    },
+    {
+     "src": "assets/img/licensing/licensing-06.webp",
+     "caption": {
+      "en": "Facade cladding elevations",
+      "ar": "واجهات الكسوة"
+     }
     }
    ]
   }
