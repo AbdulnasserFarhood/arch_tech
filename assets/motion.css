@@ -1,4 +1,8 @@
-/* motion.css — restrained motion. Nothing flashy: subtle reveal + faint drawing grid. */
+/* motion.css — arch - tech */
+
+/* registered angle so gradients can rotate smoothly */
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spin-a{to{--a:360deg}}
 
 /* faint architectural grid behind the page, very slow drift */
 body{position:relative}
@@ -14,24 +18,29 @@ body::before{
 }
 @keyframes grid-drift{to{background-position:72px 72px}}
 
-/* cards and stats fade up once when they enter the screen */
+/* project cards: soft gold glow behind, and a gold line that keeps moving around the edge */
+.card{box-shadow:0 0 36px -8px rgba(165,141,85,.5)}
+.card::before{
+  content:"";position:absolute;inset:-2px;z-index:-1;border-radius:3px;
+  background:conic-gradient(from var(--a),rgba(165,141,85,.25) 0deg,var(--gold) 45deg,rgba(165,141,85,.25) 110deg,rgba(165,141,85,.25) 360deg);
+  animation:spin-a 5s linear infinite;
+}
+.card::after{content:"";position:absolute;inset:1px;z-index:-1;background:var(--white)}
+
+/* cards fade up once when they enter the screen */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
+.card.in{transition:opacity .7s ease,transform .45s ease,box-shadow .45s ease}
+.card.in:hover{transform:translateY(-4px);box-shadow:0 22px 44px -10px rgba(165,141,85,.6)}
 
-@media (prefers-reduced-motion:reduce){
-  body::before{animation:none}
-  .reveal{opacity:1;transform:none;transition:none}
-  .card-img img{transition:none}
-}
-
-/* View Project: gentle pulse to invite the click (not aggressive) */
-.view-btn{animation:view-pulse 2.8s ease-in-out infinite}
-@keyframes view-pulse{
-  0%,100%{box-shadow:0 0 0 0 rgba(242,163,107,.55)}
-  50%{box-shadow:0 0 0 10px rgba(242,163,107,0)}
-}
-@media (prefers-reduced-motion:reduce){
-  .view-btn{animation:none}
+/* View Project: a tiny gold dot circles the button */
+.view-btn::before{
+  content:"";position:absolute;inset:-5px;z-index:-1;border-radius:4px;padding:2px;
+  background:conic-gradient(from var(--a),transparent 0deg 336deg,var(--gold) 344deg,transparent 352deg);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+          mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+  animation:spin-a 3s linear infinite;
 }
 
 /* hero text rises in once on load */
@@ -41,13 +50,13 @@ body::before{
 .hero .actions{animation-delay:.4s}
 @keyframes hero-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 
-/* card lifts and gains a shadow on hover (only after it has appeared) */
-.card.in{transition:opacity .7s ease,transform .45s ease,box-shadow .45s ease}
-.card.in:hover{transform:translateY(-4px);box-shadow:0 20px 38px -22px rgba(32,32,32,.45)}
-
-/* reduced-motion users get none of this */
+/* reduced-motion users get a static page */
 @media (prefers-reduced-motion:reduce){
-  .hero .kicker,.hero h1,.hero .sub,.hero .actions{animation:none}
+  body::before{animation:none}
+  .card::before,.view-btn::before{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
   .card.in:hover{transform:none}
+  .hero .kicker,.hero h1,.hero .sub,.hero .actions{animation:none}
+  .card-img img{transition:none}
   .float-projects{transition:none}
 }
