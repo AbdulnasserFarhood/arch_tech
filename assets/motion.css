@@ -7,16 +7,12 @@
 /* faint architectural grid behind the page, very slow drift */
 body{position:relative}
 body::before{
-  content:"";position:fixed;inset:-60px;z-index:-1;pointer-events:none;opacity:.55;
-  background-image:
-    linear-gradient(rgba(231,114,24,.09) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(231,114,24,.09) 1px,transparent 1px);
-  background-size:72px 72px;
-  -webkit-mask-image:radial-gradient(ellipse at center,#000 35%,transparent 80%);
-          mask-image:radial-gradient(ellipse at center,#000 35%,transparent 80%);
-  animation:grid-drift 80s linear infinite;
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.10;
+  background-image:url('pattern.svg');
+  background-size:360px 360px;
+  animation:pattern-drift 120s linear infinite;
 }
-@keyframes grid-drift{to{background-position:72px 72px}}
+@keyframes pattern-drift{to{background-position:360px 360px}}
 
 /* project cards: outer gold glow, and a gold dot that keeps travelling around the card */
 .card{box-shadow:0 0 44px -4px rgba(231,114,24,.55)}
