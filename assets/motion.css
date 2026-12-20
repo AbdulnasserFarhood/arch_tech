@@ -55,6 +55,7 @@ body::before{
   .card.in:hover{transform:none}
   .card::after{transition:none;transform:scaleX(1)}
   .view-btn::after{animation:none;display:none}
+  .cat-card h3 .en,.cat-card h3 .ar{animation:none}
   .hero .kicker,.hero h1,.hero .sub,.hero .actions{animation:none}
   .card-img img{transition:none}
   .float-projects{transition:none}
@@ -80,3 +81,11 @@ body::before{
   background:linear-gradient(100deg,transparent 0%,rgba(255,255,255,.5) 50%,transparent 100%);
   transform:skewX(-20deg);animation:btn-shine 3.6s ease-in-out infinite}
 @keyframes btn-shine{0%,30%{left:-60%}70%,100%{left:120%}}
+
+/* category titles: Arabic is revealed right-to-left, English left-to-right */
+@keyframes title-rtl{from{clip-path:inset(0 0 0 100%);transform:translateX(12px)}to{clip-path:inset(0 0 0 0);transform:none}}
+@keyframes title-ltr{from{clip-path:inset(0 100% 0 0);transform:translateX(-12px)}to{clip-path:inset(0 0 0 0);transform:none}}
+html[data-lang="ar"] .cat-card h3 .ar{display:inline-block}
+html[data-lang="en"] .cat-card h3 .en{display:inline-block}
+html[data-lang="ar"] .cat-card.in h3 .ar{animation:title-rtl 1.1s var(--ease) .25s both}
+html[data-lang="en"] .cat-card.in h3 .en{animation:title-ltr 1.1s var(--ease) .25s both}
