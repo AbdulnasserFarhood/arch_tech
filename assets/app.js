@@ -26,7 +26,7 @@
 
   // ---------- Data ----------
   let DATA = null;
-  const grid = document.getElementById('grid');
+  const groupsEl = document.getElementById('groups');
   const status = document.getElementById('status');
   const catOf = key => DATA.categories.find(c => c.key === key);
 
@@ -40,27 +40,36 @@
     });
   }
 
+  function cardHTML(p) {
+    const metaParts = [];
+    if (p.location) metaParts.push(bi(p.location));
+    if (p.year) metaParts.push(`<span>${esc(p.year)}</span>`);
+    return `
+    <article class="card reveal">
+      <button class="card-img" type="button" data-open="${esc(p.id)}" aria-label="${esc(p.title.en)}">
+        <img src="${esc(p.cover)}" alt="${esc(p.title.en)}" loading="lazy">
+      </button>
+      <div class="card-body">
+        <h3>${bi(p.title)}</h3>
+        ${metaParts.length ? `<p class="meta">${metaParts.join(' · ')}</p>` : ''}
+        <p class="desc">${bi(p.description)}</p>
+        <button class="view-btn" type="button" data-open="${esc(p.id)}">${bi({ en: 'View Project', ar: 'عرض المشروع' })}</button>
+      </div>
+    </article>`;
+  }
+
+  // each category: its heading and description, then its projects underneath
   function renderCards() {
-    grid.innerHTML = DATA.projects.map(p => {
-      const metaParts = [];
-      if (p.location) metaParts.push(bi(p.location));
-      if (p.year) metaParts.push(`<span>${esc(p.year)}</span>`);
+    groupsEl.innerHTML = DATA.categories.map(c => {
+      const items = DATA.projects.filter(p => p.category === c.key);
       return `
-      <article class="card reveal" data-cat="${esc(p.category)}">
-        <button class="card-img" type="button" data-open="${esc(p.id)}" aria-label="${esc(p.title.en)}">
-          <img src="${esc(p.cover)}" alt="${esc(p.title.en)}" loading="lazy">
-        </button>
-        <div class="card-body">
-          <span class="cat">${bi(catOf(p.category))}</span>
-          <h3>${bi(p.title)}</h3>
-          ${metaParts.length ? `<p class="meta">${metaParts.join(' · ')}</p>` : ''}
-          <p class="desc">${bi(p.description)}</p>
-          <button class="view-btn" type="button" data-open="${esc(p.id)}">${bi({ en: 'View Project', ar: 'عرض المشروع' })}</button>
-        </div>
-      </article>`;
+      <section class="cat-group" data-cat="${esc(c.key)}">
+        <header class="cat-head"><h3>${bi(c)}</h3><p>${bi(c.description)}</p></header>
+        <div class="grid">${items.map(cardHTML).join('')}</div>
+      </section>`;
     }).join('');
-    grid.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => openProject(b.dataset.open)));
-    grid.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+    groupsEl.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => openProject(b.dataset.open)));
+    groupsEl.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
   }
 
   function showCategoryInfo(f) {
@@ -77,8 +86,9 @@
       b.classList.toggle('active', on);
       b.setAttribute('aria-pressed', String(on));
     });
-    grid.querySelectorAll('.card').forEach(c => { c.hidden = !(f === 'all' || c.dataset.cat === f); });
-    showCategoryInfo(f);
+    document.querySelectorAll('#groups .cat-group').forEach(g => {
+      g.hidden = !(f === 'all' || g.dataset.cat === f);
+    });
     prefs.filter = f; savePrefs();
   }
 
