@@ -250,3 +250,11 @@ html[dir="rtl"] .lead-hl::after{transform-origin:right center}
 .stat-wrap.t-o .stat{color:var(--charcoal)}
 .stat-wrap.t-o .num,.stat-wrap.t-o .lbl{color:var(--charcoal)}
 .stat-wrap.t-o .stat-icon{color:var(--charcoal)}
+
+/* ---- software icons row at the top of the hero ---- */
+.sw-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.sw{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;flex:none;background:var(--c);color:#FFFFFF;
+  font-size:.82rem;font-weight:800;letter-spacing:.3px;box-shadow:0 10px 20px -12px rgba(0,0,0,.6);opacity:0}
+
+/* the colour behind each glass card follows the card's rectangle */
+.stat-blob{border-radius:6px;inset:-10px}
