@@ -258,3 +258,8 @@ html[dir="rtl"] .lead-hl::after{transform-origin:right center}
 
 /* the colour behind each glass card follows the card's rectangle */
 .stat-blob{border-radius:6px;inset:-10px}
+
+/* blob matches the card exactly; the country flags take the place of the icon */
+.stat-blob{inset:0;filter:blur(18px)}
+.flags{display:flex;align-items:center;gap:8px;height:44px;margin-bottom:14px}
+.flags svg{width:34px;height:24px;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.25);display:block}
