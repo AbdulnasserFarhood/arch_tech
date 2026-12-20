@@ -66,14 +66,17 @@
    "id": "villa-compound",
    "category": "architecture",
    "title": {
-    "en": "Villa Compound Design Proposal",
-    "ar": "مقترح تصميم مجمّع الفلل"
+    "en": "Tourist Villa Compound — Rural Damascus",
+    "ar": "مجمّع فلل سياحية — ريف دمشق"
    },
    "description": {
-    "en": "Three site-planning options for a private villa compound: 12 equal villas, two larger villas at the two ends of the site, or 10 villas for more private space. Includes zoning, master plan, entrance buffer and security point.",
-    "ar": "ثلاثة خيارات لتخطيط موقع مجمّع فلل خاص: 12 فيلا متساوية، أو فيلتين أكبر عند طرفي الموقع، أو 10 فلل لمساحات خاصة أكبر. يشمل التقسيم والمخطط العام وحزام المدخل الأخضر ونقطة الأمن."
+    "en": "Site planning and design for a plot in Rural Damascus with several two-storey tourist villas and outdoor space. The study began with the site, its surroundings, traffic and access to each villa, followed by the design of each plot's spaces, the landscape, and the floor plans of both levels, meeting the owner's requirements for privacy in each plot and comfort both outdoors and indoors.",
+    "ar": "تصميم وتخطيط لأرض في ريف دمشق تتضمن عدداً من الفلل السياحية المكوّنة من طابقين ومساحة خارجية. بدأت الدراسة بتحليل الأرض ومحيطها وحركة السيارات والمداخل لكل فيلا، ثم تصميم فراغات كل مقسم وتصميم اللاندسكيب ومساقط الطابقين، بما يلبّي شرط المالك من حيث الخصوصية لكل مقسم والراحة في الخارج والداخل."
    },
-   "location": null,
+   "location": {
+    "en": "Rural Damascus, Syria",
+    "ar": "ريف دمشق، سوريا"
+   },
    "year": null,
    "cover": "assets/img/villa-compound/14.webp",
    "video": null,
@@ -148,14 +151,17 @@
    "id": "urban-massing",
    "category": "architecture",
    "title": {
-    "en": "Campus Urban Massing",
-    "ar": "الكتلة العمرانية لمجمّع جامعي"
+    "en": "Administrative Complex — Urban Design",
+    "ar": "تجمّع إداري — تصميم عمراني"
    },
    "description": {
-    "en": "Campus-scale urban massing study showing building blocks and landscaped open spaces.",
-    "ar": "دراسة كتل عمرانية على مستوى مجمّع، تُظهر المباني والمساحات المفتوحة المنسقة."
+    "en": "University project for an administrative complex in Damascus. The urban design covers streets, open spaces, circulation and building masses, along with the facade design of the buildings and the function of each building.",
+    "ar": "مشروع جامعي لتجمّع إداري في دمشق، تضمّن دراسة التصميم العمراني من شوارع وفراغات وحركة وكتل، إضافةً إلى تصميم واجهات المباني وتحديد وظيفة كل مبنى."
    },
-   "location": null,
+   "location": {
+    "en": "Damascus, Syria",
+    "ar": "دمشق، سوريا"
+   },
    "year": null,
    "cover": "assets/img/urban-massing/01.webp",
    "video": null,
@@ -170,14 +176,17 @@
    "id": "towers",
    "category": "architecture",
    "title": {
-    "en": "Residential Towers",
-    "ar": "أبراج سكنية"
+    "en": "Five Residential Towers — Marota City",
+    "ar": "خمسة أبراج سكنية — ماروتا سيتي"
    },
    "description": {
-    "en": "High-rise residential facade and tower studies with cantilevered balconies, planted terraces and a sculpted structural frame.",
-    "ar": "دراسات واجهات وأبراج سكنية مرتفعة، بشرفات بارزة وتراسات مزروعة وهيكل إنشائي منحوت."
+    "en": "Design and study of five residential towers with the office of Eng. Hazar Al-Dakr in Marota City, Damascus. The study covers architectural plans for the basements, commercial and residential floors, all services, landscape and external form, and negotiations with the owner to reach the required outcome within the requirements of Damascus Governorate. All architectural plans, facades, floor plans, renders and interior and exterior finishes were delivered, and all five designs were approved.",
+    "ar": "تصميم ودراسة 5 أبراج سكنية بالتعاون مع مكتب المهندسة هزار الدقر في ماروتا سيتي. تشمل الدراسة المخططات المعمارية للأقبية والطوابق التجارية والسكنية، وجميع الخدمات، واللاندسكيب، والشكل الخارجي، والتفاوض مع المالك للوصول للنتيجة المطلوبة ضمن شروط محافظة دمشق. تم تسليم جميع المخططات المعمارية والواجهات والمساقط وصور الرندر والتشطيبات الداخلية والخارجية، وتم قبول التصاميم الخمسة."
    },
-   "location": null,
+   "location": {
+    "en": "Marota City, Damascus",
+    "ar": "ماروتا سيتي، دمشق"
+   },
    "year": null,
    "cover": "assets/img/towers/01.webp",
    "video": "assets/video/project-video.mp4",
@@ -256,14 +265,17 @@
    "id": "classic-villa",
    "category": "architecture",
    "title": {
-    "en": "Classical Villa Design",
-    "ar": "تصميم فيلا كلاسيكية"
+    "en": "Residential Villa — Saudi Arabia",
+    "ar": "فيلا سكنية — السعودية"
    },
    "description": {
-    "en": "Classical villa exterior with arched openings, decorative stone panels, a rooftop railing and a pool terrace.",
-    "ar": "واجهة فيلا كلاسيكية بفتحات مقوّسة وألواح حجرية زخرفية ودرابزين على السطح وتراس مسبح."
+    "en": "Residential villa design and landscape in Saudi Arabia, in the traditional style common in the country and according to the client's budget.",
+    "ar": "تصميم فيلا سكنية ولاندسكيب في السعودية، على النمط المتعارف عليه في البلد، وحسب ميزانية العميل."
    },
-   "location": null,
+   "location": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
    "year": null,
    "cover": "assets/img/classic-villa/01.webp",
    "video": null,
@@ -278,14 +290,17 @@
    "id": "landscape",
    "category": "architecture",
    "title": {
-    "en": "Landscape & Garden Elements",
-    "ar": "عناصر تنسيق الحدائق"
+    "en": "Stone Landmark & Garden Facades — Saudi Arabia",
+    "ar": "معلم حجري وواجهات حديقة — السعودية"
    },
    "description": {
-    "en": "Outdoor courtyard landscape: a perforated concrete screen, planted beds, water features and garden benches.",
-    "ar": "تنسيق فناء خارجي: جدار خرساني مثقّب، وأحواض نباتية، ومسطحات مائية، ومقاعد حديقة."
+    "en": "Stone landmark design for the company Hajar, and facade design for a garden in Saudi Arabia.",
+    "ar": "تصميم معلم حجري لشركة حجر، وتصميم واجهات في حديقة في السعودية."
    },
-   "location": null,
+   "location": {
+    "en": "Saudi Arabia",
+    "ar": "السعودية"
+   },
    "year": null,
    "cover": "assets/img/landscape/02.webp",
    "video": null,
