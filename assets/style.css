@@ -211,3 +211,9 @@ footer{padding:30px 0;color:var(--muted);font-size:.88rem;text-align:center}
 .pm-close:hover,#lb .lb-close:hover{background:#3A1D5C;transform:scale(1.08);box-shadow:0 10px 22px -6px rgba(42,24,70,.7)}
 .pm-close:hover span,#lb .lb-close:hover span{transform:rotate(90deg)}
 .pm-close:focus-visible,#lb .lb-close:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* ---- close buttons: on the left, × drawn centred inside the circle ---- */
+.pm-close,#cm .pm-close,#lb .lb-close{left:14px;right:auto;inset-inline-start:14px;inset-inline-end:auto}
+.pm-close span,#lb .lb-close span{position:relative;width:18px;height:18px;font-size:0;color:transparent;display:block}
+.pm-close span::before,.pm-close span::after,#lb .lb-close span::before,#lb .lb-close span::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:2px;border-radius:2px;background:#FFFFFF;transform:translate(-50%,-50%) rotate(45deg)}
+.pm-close span::after,#lb .lb-close span::after{transform:translate(-50%,-50%) rotate(-45deg)}
