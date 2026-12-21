@@ -293,3 +293,8 @@ html[dir="rtl"] .lead-hl::after{transform-origin:right center}
 /* ---- top menu: orange background on hover ---- */
 nav a{border-radius:8px;transition:background .3s ease,color .3s ease}
 nav a:hover{background:var(--gold);color:var(--white)}
+
+/* ---- About section: same left edge as the other sections, heading as an orange button ---- */
+#about .wrap.narrow{max-width:1180px}
+#about .wrap.narrow > *{max-width:820px}
+#about .sec-title{display:inline-block;background:var(--gold);color:var(--white);padding:8px 20px;border-radius:10px;margin-bottom:24px}
