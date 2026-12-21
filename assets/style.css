@@ -285,3 +285,11 @@ html[dir="rtl"] .lead-hl::after{transform-origin:right center}
 
 /* software icons: the official logos */
 .sw-row img.sw{background:none;object-fit:cover;border-radius:10px;box-shadow:0 10px 20px -12px rgba(0,0,0,.6)}
+
+/* ---- language button: orange, rounded ---- */
+.lang-btn{background:var(--gold);border:0;border-radius:10px;color:var(--white);padding:7px 14px;font-weight:700}
+.lang-btn:hover{background:#D0630F;color:var(--white)}
+
+/* ---- top menu: orange background on hover ---- */
+nav a{border-radius:8px;transition:background .3s ease,color .3s ease}
+nav a:hover{background:var(--gold);color:var(--white)}
