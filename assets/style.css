@@ -263,3 +263,19 @@ html[dir="rtl"] .lead-hl::after{transform-origin:right center}
 .stat-blob{inset:0;filter:blur(18px)}
 .flags{display:flex;align-items:center;gap:8px;height:44px;margin-bottom:14px}
 .flags svg{width:34px;height:24px;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.25);display:block}
+
+/* experience cards: all plain glass on one purple background */
+.stat-wrap.t-o .stat-blob{background:var(--charcoal);opacity:.95}
+.stat-wrap.t-o .stat{color:var(--white)}
+.stat-wrap.t-o .num,.stat-wrap.t-o .lbl{color:var(--white)}
+.stat-wrap.t-o .lbl{color:rgba(255,255,255,.85)}
+.stat-wrap.t-o .stat-icon{color:var(--gold)}
+
+/* experience section: one solid purple background, plain glass cards on top */
+#numbers{background:var(--charcoal)}
+#numbers .sec-title{color:var(--white)}
+.stat-blob{display:none}
+.stat-wrap .stat{background:rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.4)}
+.stat-wrap .stat,.stat-wrap .num,.stat-wrap .lbl{color:var(--white)}
+.stat-wrap .lbl{color:rgba(255,255,255,.85)}
+.stat-wrap .stat-icon{color:var(--gold)}
